@@ -1,6 +1,6 @@
 # 🛡️ FraudShield — Real-time Credit Card Fraud Detection
 
-> Built by Srikar Rayaprolu · 1st year Data Science · K.R. Mangalam University
+> Built by Srikar Rayaprolu · B.Tech CSE (Data Science) · K.R. Mangalam University
 
 [![ROC-AUC](https://img.shields.io/badge/ROC--AUC-0.9814-green)]()
 [![Model](https://img.shields.io/badge/Model-XGBoost-blue)]()
